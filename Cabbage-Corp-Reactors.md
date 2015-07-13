@@ -6,18 +6,18 @@ The standard Síva reactor is much more fuel efficient than other reactor while 
 Every Síva reactor can be switched to an alternative mode using the included "Cabbage Corp Toolset", accessible via the ship's status screen.
 
 
-Level | Power   | Efficiency | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
------ | -----   | ---------- | ------------- | ------------- | -----           | ----
-1     | 5 MW    | 24 %       | 14,000 units  | Level 1       | 700             | 2.5
-2     | 10 MW   | 24 %       | 31,000 units  | Levels 1-2    | 1,600           | 3.0
-3     | 17 MW   | 24 %       | 60,000 units  | Levels 1-3    | 3,100           | 3.5
-4     | 31 MW   | 24 %       | 125,000 units | Levels 2-4    | 6,400           | 4.0
-5     | 57 MW   | 24 %       | 260,000 units | Levels 3-5    | 13,500          | 4.5
-6     | 100 MW  | 26 %       | 560,000 units | Levels 4-6    | 29,000          | 5.5
-7     | 170 MW  | 26 %       | 1,100 k units | Levels 5-7    | 57,000          | 6.0
-8     | 310 MW  | 26 %       | 2,200 k units | Levels 6-8    | 110,000         | 6.5
-9     | 560 MW  | 26 %       | 4,600 k units | Levels 7-9    | 240,000         | 7.0
-10    | 1000 MW | 26 %       | 9,300 k units | Levels 8-10   | 480,000         | 7.5
+Level | Power (MW)  | Efficiency | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
+----: | ---------:  | ---------: | ------------: | ------------: | --------------: | ----------:
+1     | 5           | 24 %       | 14,000        | Level 1       | 700             | 2.5
+2     | 10          | 24 %       | 31,000        | Levels 1-2    | 1,600           | 3.0
+3     | 17          | 24 %       | 60,000        | Levels 1-3    | 3,100           | 3.5
+4     | 31          | 24 %       | 125,000       | Levels 2-4    | 6,400           | 4.0
+5     | 57          | 24 %       | 260,000       | Levels 3-5    | 13,500          | 4.5
+6     | 100         | 26 %       | 560,000       | Levels 4-6    | 29,000          | 5.5
+7     | 170         | 26 %       | 1,100,000     | Levels 5-7    | 57,000          | 6.0
+8     | 310         | 26 %       | 2,200,000     | Levels 6-8    | 110,000         | 6.5
+9     | 560         | 26 %       | 4,600,000     | Levels 7-9    | 240,000         | 7.0
+10    | 1,000       | 26 %       | 9,300,000     | Levels 8-10   | 480,000         | 7.5
 
 ***
 
