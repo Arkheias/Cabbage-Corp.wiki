@@ -1,5 +1,3 @@
-# Cabbage Corp Reactors
-
 ![Standard Síva Reactor](https://cloud.githubusercontent.com/assets/12108199/8657936/37bad350-2966-11e5-921e-31170656c8ab.jpg) | Standard Síva  Reactors
 ------------: | :------------
 
