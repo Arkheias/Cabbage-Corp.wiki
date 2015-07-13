@@ -32,7 +32,7 @@ The mod can be located at the following URL: [Official Forum Post](http://forums
 * Cabbage Corp Cargo Holds
 * Cabbage Corp Nanofacs
 * Cabbage Corp Refineries
-* [Cabbage Corp Reactors](https://github.com/Arkheias/Cabbage-Corp/wiki/Reactors)
+* [Cabbage Corp Reactors](https://github.com/Arkheias/Cabbage-Corp/wiki/Cabbage-Corp-Reactors)
 
 ### Miscellaneous Items
 
