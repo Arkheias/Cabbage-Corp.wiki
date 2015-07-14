@@ -5,7 +5,6 @@ The standard Síva reactor is much more fuel efficient than other reactor while 
  
 Every Síva reactor can be switched to an alternative mode using the included "Cabbage Corp Toolset", accessible via the ship's status screen.
 
-
 Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
 ----: | ---------:  | -------------: | ------------: | ------------: | --------------: | ----------:
 1     | 5           | 24             | 14,000        | L. 1          | 700             | 2.5
@@ -21,7 +20,7 @@ Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (cr
 
 ***
 
-![(alt. mode) Síva Reactor](https://cloud.githubusercontent.com/assets/12108199/8658627/ab9e0b76-296a-11e5-87b5-6330170f7e82.jpg) | Síva  Reactors (alt. mode)
+![Standard Síva Reactor (alt. mode)](https://cloud.githubusercontent.com/assets/12108199/8663340/4a6247a8-298f-11e5-8bd6-552ac0a390db.jpg) | Síva  Reactors (alt. mode)
 ------------: | :------------
 
 Síva reactors in their alternative mode provide approximately 1.5x more power but are half as efficient.  Reactors in this mode are unstable and can occasionally spontaneously begin to overload, after which they tend to explode.  Higher level reactors are generally less likely to start overloading and last longer before exploding once they do.  Higher level reactors also have a chance of ejecting from the ship instead of exploding in the ship.
@@ -46,7 +45,59 @@ Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (cr
 ![Dual Síva Reactor](https://cloud.githubusercontent.com/assets/12108199/8658608/8ada37ca-296a-11e5-86d2-03ae39351043.jpg) | Dual Síva  Reactors
 ------------: | :------------
 
+Dual Síva reactors are twice as powerful as standard Síva reactors and slightly more efficient, though they each require two device slots to install.
+
+Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
+----: | ---------:  | -------------: | ------------: | ------------: | --------------: | ----------:
+1     | 11          | 26             | 27,000        | L. 1          | 1,500           | 5.0
+2     | 19          | 26             | 62,000        | L. 1-2        | 3,400           | 6.0
+3     | 35          | 26             | 120,000       | L. 1-3        | 6,500           | 7.0
+4     | 63          | 26             | 250,000       | L. 2-4        | 13,500          | 8.0
+5     | 115         | 26             | 520,000       | L. 3-5        | 28,500          | 9.0
+6     | 200         | 28             | 1,100,000     | L. 4-6        | 61,500          | 11.0
+7     | 340         | 28             | 2,200,000     | L. 5-7        | 121,000         | 12.0
+8     | 620         | 28             | 4,400,000     | L. 6-8        | 243,000         | 13.0
+9     | 1,100       | 28             | 9,200,000     | L. 7-9        | 510,000         | 14.0
+10    | 2,000       | 28             | 19,000,000    | L. 8-10       | 1,000,000       | 15.0
+
+***
+
+![Dual Síva Reactor (alt. mode)](https://cloud.githubusercontent.com/assets/12108199/8663346/5b28a3e8-298f-11e5-85d6-8ac38a62b287.jpg) | Dual Síva  Reactors (alt. mode)
+------------: | :------------
+
+The dual Síva reactor alternate mode works in the same way as the standard Síva reactor alternate mode.
+
+Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
+----: | ---------:  | -------------: | ------------: | ------------: | --------------: | ----------:
+1     | 16          | 13             | 27,000        | L. 1          | 1,500           | 5.0
+2     | 29          | 13             | 62,000        | L. 1-2        | 3,400           | 6.0
+3     | 52          | 13             | 120,000       | L. 1-3        | 6,500           | 7.0
+4     | 94          | 13             | 250,000       | L. 2-4        | 13,500          | 8.0
+5     | 170         | 13             | 520,000       | L. 3-5        | 28,500          | 9.0
+6     | 300         | 14             | 1,100,000     | L. 4-6        | 61,500          | 11.0
+7     | 510         | 14             | 2,200,000     | L. 5-7        | 121,000         | 12.0
+8     | 930         | 14             | 4,400,000     | L. 6-8        | 243,000         | 13.0
+9     | 1,700       | 14             | 9,200,000     | L. 7-9        | 510,000         | 14.0
+10    | 3,000       | 14             | 19,000,000    | L. 8-10       | 1,000,000       | 15.0
+
 ***
 
 ![Auxiliary Síva Reactor](https://cloud.githubusercontent.com/assets/12108199/8658639/c4d0cc1e-296a-11e5-84c7-6f8ffbe5119d.jpg) | Auxiliary Síva  Reactors
 ------------: | :------------
+
+Auxiliary reactors do not require the standard reactor slot. Their efficiency is relative to the primary reactor of the ship.  
+
+Example: For the level 3 auxiliary reactor, its efficiency is 85% of 15 (12.75) if no primary reactor is installed, 85% of 24 (20.4) if a level 1-5 standard Síva reactor is installed, and 85% of 26 (22.1) if either a level 1-5 dual Síva reactor or a level 6-10 standard Síva reactor is installed.
+
+Level | Power (MW)  | Efficiency (%) | Fuel Capacity | Fuel Criteria | Value (credits) | Mass (tons)
+----: | ---------:  | -------------: | ------------: | ------------: | --------------: | ----------:
+1     | 5           | 85             | N/A           | N/A           | 900             | 2.0
+2     | 10          | 85             | N/A           | N/A           | 2,100           | 2.5
+3     | 17          | 85             | N/A           | N/A           | 5,000           | 3.0
+4     | 31          | 85             | N/A           | N/A           | 8,200           | 3.5
+5     | 57          | 85             | N/A           | N/A           | 17,400          | 4.0
+6     | 100         | 90             | N/A           | N/A           | 37,000          | 5.0
+7     | 170         | 90             | N/A           | N/A           | 73,000          | 5.5
+8     | 310         | 90             | N/A           | N/A           | 141,000         | 6.0
+9     | 560         | 90             | N/A           | N/A           | 310,000         | 6.5
+10    | 1,000       | 90             | N/A           | N/A           | 620,000         | 7.0
